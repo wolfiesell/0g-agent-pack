@@ -9,8 +9,6 @@ It is designed to be installed or loaded by developer tooling (CLI, IDE, agent r
 - Failure diagnostics
 - Behavioral constraints
 
-This is **not training** and **not fine-tuning**. It is runtime capability injection.
-
 ## What this enables
 When this pack is active, an AI agent can:
 - Deploy and interact with smart contracts on 0G Chain
