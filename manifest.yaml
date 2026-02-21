@@ -1,0 +1,13 @@
+name: 0g-development
+description: Agent capability pack for building on 0G Labs (chain, storage, compute).
+version: 0.1.0
+applies_to:
+  - 0G Labs
+  - 0G Chain
+  - 0G Storage
+  - 0G Compute
+entrypoints:
+  knowledge: knowledge/
+  workflows: workflows/
+  tools: tools/
+  failures: failures/

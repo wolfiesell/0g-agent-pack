@@ -1,0 +1,10 @@
+name: 0g_rpc
+description: JSON-RPC interface to 0G Chain
+inputs:
+  method: string
+  params: array
+outputs:
+  result: object
+notes:
+  - Compatible with Ethereum JSON-RPC
+  - Use 0G-specific endpoints and chain IDs

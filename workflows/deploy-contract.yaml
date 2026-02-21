@@ -1,0 +1,14 @@
+task: deploy_contract_on_0g
+preconditions:
+  - Wallet private key available
+  - 0G RPC endpoint configured
+steps:
+  - Compile Solidity contract with EVM version set to Cancun
+  - Configure network with 0G chain ID and RPC URL
+  - Deploy contract using standard EVM tooling
+  - Wait for transaction confirmation
+outputs:
+  - contract_address
+validation:
+  - Contract address is non-null
+  - Transaction receipt status is success

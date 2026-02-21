@@ -1,0 +1,14 @@
+name: 0g_compute_cli
+description: CLI for 0G Compute (inference and fine-tuning)
+commands:
+  - login
+  - deposit
+  - inference
+  - fine-tuning
+inputs:
+  provider_address: string
+  model: string
+  data: string
+outputs:
+  task_id: string
+  result: object

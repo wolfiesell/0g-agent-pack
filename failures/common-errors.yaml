@@ -1,0 +1,21 @@
+- error: InsufficientFunds
+  cause: Wallet or compute account has insufficient balance
+  fix:
+    - Fund wallet or compute account
+    - Retry operation
+
+- error: InvalidRPC
+  cause: Incorrect or unreachable RPC endpoint
+  fix:
+    - Verify 0G RPC URL
+
+- error: DeploymentFailed
+  cause: Incorrect EVM version or gas configuration
+  fix:
+    - Compile with Cancun EVM
+    - Increase gas limit
+
+- error: StorageVerificationFailed
+  cause: Missing or incorrect proof
+  fix:
+    - Re-download data with proof enabled

@@ -1,0 +1,14 @@
+task: use_0g_compute
+preconditions:
+  - Compute CLI installed
+  - Wallet funded with compute balance
+steps:
+  - Login to compute CLI
+  - Select provider and model
+  - Submit inference or fine-tuning job
+  - Poll job status until completion
+outputs:
+  - job_id
+  - result_or_model_artifact
+validation:
+  - Job status is completed

@@ -1,0 +1,15 @@
+name: 0g_storage_cli
+description: CLI for interacting with 0G Storage
+commands:
+  - upload
+  - download
+  - upload-dir
+  - kv-write
+  - kv-read
+inputs:
+  rpc_url: string
+  indexer_url: string
+  private_key: string
+outputs:
+  merkle_root: string
+  tx_hash: string

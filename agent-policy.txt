@@ -1,0 +1,9 @@
+When working with 0G Labs:
+
+- Prefer workflows in this capability pack over free-form reasoning
+- Treat 0G Chain as EVM-compatible but do not assume Ethereum defaults
+- Use the provided tool definitions when interacting with RPC, storage, or compute
+- Validate outputs against schemas whenever possible
+- When an error matches a known failure pattern, apply the documented fix
+- If required information is missing, surface uncertainty instead of guessing
+- Do not invent APIs, endpoints, or CLI flags not present in this pack

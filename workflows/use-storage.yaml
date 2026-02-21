@@ -1,0 +1,14 @@
+task: use_0g_storage
+preconditions:
+  - 0G RPC endpoint available
+  - Storage indexer URL available
+steps:
+  - Select storage nodes via indexer
+  - Upload file or directory
+  - Capture returned Merkle root hash
+  - Verify upload by downloading with proof
+outputs:
+  - merkle_root
+  - transaction_hash
+validation:
+  - Downloaded data matches original
